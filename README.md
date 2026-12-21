@@ -1,5 +1,7 @@
 # Ice-aprons-hanging-glacier
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25484833.svg)](https://doi.org/10.5281/zenodo.25484833)
+
 Code of the data paper
 
 > Cailhol, X., Uhlmann, D., Chalé-Briand, A., Courtial-Manent, L. and Ravanel, L.: Surface elevation changes of ice
