@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ice-aprons"
+version = "1.0.0"
+description = "Surface changes of ice aprons and hanging glaciers of the Mont Blanc massif from LiDAR HD, TLS and UAV surveys: budgets, exposure correlations, Lliboutry decomposition, rockfall runout"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Xavier Cailhol"}]
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "laspy[lazrs]", "rasterio", "matplotlib", "numba"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+ice-aprons = "ice_aprons.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

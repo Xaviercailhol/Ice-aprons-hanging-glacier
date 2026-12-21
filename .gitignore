@@ -1,0 +1,7 @@
+data/
+data_ice/
+results/
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/

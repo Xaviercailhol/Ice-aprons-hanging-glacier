@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the dataset below."
+title: "ice-aprons: surface changes of ice aprons and hanging glaciers of the Mont Blanc massif (code)"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Xaviercailhol/ice-aprons-mont-blanc"
+authors:
+  - family-names: Cailhol
+    given-names: Xavier
+    affiliation: "EDYTEM, Université Savoie Mont Blanc, CNRS"
+references:
+  - type: article
+    title: "Surface elevation changes of ice aprons and hanging glaciers in the Mont Blanc massif from repeated terrestrial LiDAR, UAV photogrammetry and the national airborne LiDAR (2022–2026)"
+    authors:
+      - family-names: Cailhol
+        given-names: Xavier
+      - family-names: Uhlmann
+        given-names: Danny
+      - family-names: Chalé-Briand
+        given-names: Antonin
+      - family-names: Courtial-Manent
+        given-names: Léa
+      - family-names: Ravanel
+        given-names: Ludovic
+    journal: "Earth System Science Data (submitted)"
+  - type: dataset
+    title: "Ice aprons and hanging glaciers of the Mont Blanc massif (2022-2026): repeated terrestrial LiDAR, UAV photogrammetry and airborne LiDAR, registered clouds, M3C2 surface changes and outlines"
+    authors:
+      - family-names: Cailhol
+        given-names: Xavier
+    publisher: Zenodo
+    doi: "10.5281/zenodo.TO_COMPLETE"

@@ -1,0 +1,9 @@
+{
+  "title": "ice-aprons: surface changes of ice aprons and hanging glaciers of the Mont Blanc massif (code)",
+  "upload_type": "software",
+  "description": "Python code of the ice-apron data paper: ice budgets of each pair of surveys from M3C2 core points, correlations with the potential incoming solar radiation, slope and aspect, Lliboutry decomposition, Tour Ronde rockfall runout and ablation in the runout zone; processing scripts (CloudComPy registration, classification, M3C2, PISR). Reproduces the published values from the Zenodo dataset.",
+  "creators": [{"name": "Cailhol, Xavier", "affiliation": "EDYTEM, Université Savoie Mont Blanc, CNRS"}],
+  "license": "MIT",
+  "keywords": ["ice apron", "hanging glacier", "M3C2", "terrestrial laser scanning", "UAV photogrammetry", "LiDAR HD", "Mont Blanc"],
+  "related_identifiers": [{"relation": "isSupplementTo", "identifier": "10.5281/zenodo.TO_COMPLETE", "resource_type": "dataset"}]
+}

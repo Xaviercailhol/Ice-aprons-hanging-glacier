@@ -1,0 +1,28 @@
+# Serac falls of the east face of the Mont Blanc du Tacul (2025): DEM of difference between the LiDAR HD (July 2022)
+# and the UAV cloud of 29 June 2025, computed with the rockfall code (https://github.com/Xaviercailhol/rockfall-volumes-lidarhd).
+# Run from this repository:  rockfall-volumes volume mont_blanc_du_tacul_east_face_seracs --data <ice-apron dataset> --config config/tacul_seracs.toml
+[defaults.registration]
+thinning = 0.1
+coarse = "auto"
+threshold = 1.5
+buffer_cells = 12
+rounds = 4
+stop_translation = 0.02
+icp_thinning = 0.25
+overlap = 0.9
+max_iter = 200
+
+[mont_blanc_du_tacul_east_face_seracs]
+name = "Mont Blanc du Tacul, east-face seracs"
+uav_cloud = "raw/photogrammetry_2025-06-29_dense_cloud.laz"
+# the LiDAR HD tile is stored once, with the Triangle du Tacul
+lidarhd_tiles = ["../triangle_du_tacul/raw/LHD_FXX_1001_6537_PTS_C_LAMB93_IGN69.copc.laz"]
+# the raw cloud was first aligned by hand in CloudCompare; the ICP starts from there
+initial_matrix = "processed/manual_alignment_raw_to_aligned.txt"
+published_matrix = "processed/icp_matrix_raw_to_L93.txt"
+[mont_blanc_du_tacul_east_face_seracs.registration]
+[mont_blanc_du_tacul_east_face_seracs.volume]
+loss_seeds = [[1001690, 6536715]]
+threshold = 3.0
+margin_m = 5.0
+wall_normal = true

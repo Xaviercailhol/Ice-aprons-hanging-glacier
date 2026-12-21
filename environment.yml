@@ -1,0 +1,14 @@
+# conda env create -f environment.yml && conda activate ice-aprons && pip install -e .
+name: ice-aprons
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - laspy
+  - lazrs-python
+  - rasterio
+  - matplotlib
+  - numba
+  - pytest
+  - pip
