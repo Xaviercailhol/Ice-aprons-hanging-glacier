@@ -3,7 +3,7 @@ message: "If you use this code, please cite the paper and the dataset below."
 title: "ice-aprons: surface changes of ice aprons and hanging glaciers of the Mont Blanc massif (code)"
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/Xaviercailhol/ice-aprons-mont-blanc"
+repository-code: "https://github.com/Xaviercailhol/Ice-aprons-hanging-glacier"
 authors:
   - family-names: Cailhol
     given-names: Xavier

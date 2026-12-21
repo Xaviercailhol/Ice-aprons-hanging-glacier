@@ -1,4 +1,4 @@
-# ice-aprons-mont-blanc
+# Ice-aprons-hanging-glacier
 
 Code of the data paper
 
@@ -42,8 +42,8 @@ tests/             quick tests on synthetic data
 Python 3.11 or later:
 
 ```bash
-git clone https://github.com/Xaviercailhol/ice-aprons-mont-blanc.git
-cd ice-aprons-mont-blanc
+git clone https://github.com/Xaviercailhol/Ice-aprons-hanging-glacier.git
+cd Ice-aprons-hanging-glacier
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[test]"
 pytest                                                 # 5 tests, a few seconds
