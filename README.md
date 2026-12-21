@@ -6,7 +6,7 @@ Code of the data paper
 > aprons and hanging glaciers in the Mont Blanc massif from repeated terrestrial LiDAR, UAV photogrammetry and the
 > national airborne LiDAR (2022–2026), Earth System Science Data, submitted.
 
-and of its dataset on Zenodo: **doi:10.5281/zenodo.TO_COMPLETE**.
+and of its dataset on Zenodo: **[doi:10.5281/zenodo.25482120](https://doi.org/10.5281/zenodo.25482120)**.
 
 Five sites of the Mont Blanc massif: the Linceul (ice apron of the Grandes Jorasses), the Mallory (hanging glacier of
 the Aiguille du Midi), the ice aprons of the Tour Ronde north face and of the Triangle du Tacul, and the serac falls of
