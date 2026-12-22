@@ -65,8 +65,8 @@ data/
     triangle_du_tacul/  mont_blanc_du_tacul_east_face_seracs/
 ```
 
-The analyses use only `<site>/processed/` (M3C2 core points, PISR and DEM rasters, outlines); the raw clouds and the
-images are needed only by `processing/`.
+The analyses use only `<site>/processed/` (M3C2 core points, PISR and DEM rasters, outlines); the raw clouds
+are needed only by `processing/`. The drone images are not in the dataset (size).
 
 ## Use
 

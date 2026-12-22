@@ -5,5 +5,5 @@
   "creators": [{"name": "Cailhol, Xavier", "affiliation": "EDYTEM, Université Savoie Mont Blanc, CNRS"}],
   "license": "MIT",
   "keywords": ["ice apron", "hanging glacier", "M3C2", "terrestrial laser scanning", "UAV photogrammetry", "LiDAR HD", "Mont Blanc"],
-  "related_identifiers": [{"relation": "isSupplementTo", "identifier": "10.5281/zenodo.25482120", "resource_type": "dataset"}, {"relation": "isSupplementTo", "identifier": "10.5281/zenodo.25482130", "resource_type": "dataset"}, {"relation": "isSupplementTo", "identifier": "10.5281/zenodo.25482118", "resource_type": "dataset"}]
+  "related_identifiers": [{"relation": "isSupplementTo", "identifier": "10.5281/zenodo.25482120", "resource_type": "dataset"}, {"relation": "isSupplementTo", "identifier": "10.5281/zenodo.25482118", "resource_type": "dataset"}]
 }
