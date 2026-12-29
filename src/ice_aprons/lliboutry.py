@@ -117,7 +117,8 @@ def ice_dh_grids(data, site, periods):
     for p in periods:
         d1, d2 = p.split("__")
         d = read_pair(data, find_pair(site, d1, d2))
-        out[p] = dh_grid(d["xyz"][d["ice"], :2], d["dh"][d["ice"]])
+        m = d.get("outline", d["ice"])      # Mallory: outline here, glacier body applied to the grid (body_only)
+        out[p] = dh_grid(d["xyz"][m, :2], d["dh"][m])
     return out
 
 

@@ -9,7 +9,7 @@ three processing chains, see docs/method.md); `read_pair` returns them under com
 What is 'ice' at each site (the rule of the paper, Sect. 4.2):
 * Linceul: classification in (1 ice, 2 uncertain with a significant change) inside the envelope of the hand-drawn
   cut-outs of the glacier (glacier_body = 1).
-* Mallory: inside the glacier outline (glacier = 1).
+* Mallory: inside the glacier body (processed/glacier_body_mask_0.5m.tif), the same for all pairs.
 * Tour Ronde: ice of the pair (Linceul rule inside the two hand-drawn aprons grown by 3 m), apron_id > 0.
 * Triangle du Tacul: ice of the classifier (no hand-drawn outline yet).
 """
@@ -100,7 +100,17 @@ def read_pair(data: Path, pair: Pair) -> dict:
         out["class1"], out["class2"] = g("classe_1"), g("classe_2")
         out["normal_z"] = g("normale_z").astype(float)
         out["stable_rock"] = g("roche_stable").astype(bool)
-        out["ice"] = ok & (g("glacier") == 1)
+        # glacier body (same outline for all pairs), not the wider hand-drawn outline (field glacier)
+        import rasterio
+        with rasterio.open(Path(data) / pair.site / "processed" / "glacier_body_mask_0.5m.tif") as r:
+            body, t = r.read(1) == 1, r.transform
+        c = np.floor((out["xyz"][:, 0] - t.c) / t.a).astype(int)
+        w = np.floor((out["xyz"][:, 1] - t.f) / t.e).astype(int)
+        inside = (c >= 0) & (w >= 0) & (c < body.shape[1]) & (w < body.shape[0])
+        out["glacier_body"] = np.zeros(len(c), bool)
+        out["glacier_body"][inside] = body[w[inside], c[inside]]
+        out["ice"] = ok & out["glacier_body"]
+        out["outline"] = ok & (g("glacier") == 1)      # dh grids of the decomposition, masked later on the body
     else:
         for k in ("class_date1", "class_date2", "scar_id", "slope_deg", "aspect_deg", "apron_id"):
             out[k] = g(k)

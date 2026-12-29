@@ -24,7 +24,7 @@ The core points of each pair are in the dataset (`<site>/processed/m3c2/m3c2_<da
   (glacier_body = 1: union of the cut-outs of five surveys, closed, holes filled and grown by 3 m, on 1 m cells of
   the mean plane of the glacier). Sure rock with a significant change (rockfall scar, debris) is classification 3 and
   is left out.
-* **Mallory**: inside the glacier outline (glacier = 1).
+* **Mallory**: inside the glacier body (`processed/glacier_body_mask_0.5m.tif`), the same for all pairs.
 * **Tour Ronde**: same rule as the Linceul inside the two aprons drawn by hand on the 2022 LiDAR HD and grown by
   3 m (apron_id 1 lower, 2 upper).
 * **Triangle du Tacul**: ice of the classifier (no outline drawn yet).
